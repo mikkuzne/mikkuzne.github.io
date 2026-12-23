@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: AWS launches I contributed science to, and open-source projects I build on the side.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [work, open-source]
 horizontal: false
 ---
 
