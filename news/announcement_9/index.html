@@ -34,7 +34,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "AWS launches I contributed science to, and open-source projects I build on the side.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -75,11 +75,26 @@ ninja.data = [{
           description: "Telegram bot that builds sandboxed web apps and narrates its own behavior",
           section: "Projects",handler: () => {
               window.location.href = "/projects/apparty/";
+            },},{id: "projects-bedrock-stateful-guardrails-security-threat-check",
+          title: 'Bedrock stateful guardrails · security threat check',
+          description: "Checks agent tool calls before they run (gated preview, November 2026)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bedrock-stateful-guardrails/";
             },},{id: "projects-clawguard",
           title: 'ClawGuard',
           description: "AI workload observer — watches what local agents are doing, never blocks",
           section: "Projects",handler: () => {
               window.location.href = "/projects/clawguard/";
+            },},{id: "projects-aws-continuum-for-agents",
+          title: 'AWS Continuum for agents',
+          description: "Finds the AI agents running across clouds, including shadow agents (gated preview, December 2026)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/continuum-for-agents/";
+            },},{id: "projects-amazon-guardduty-ai-protection",
+          title: 'Amazon GuardDuty AI Protection',
+          description: "Threat detection for AWS AI workloads (launched July 2026)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/guardduty-ai-protection/";
             },},{id: "projects-pitchclaw",
           title: 'pitchclaw',
           description: "LLM-curated calibrated priors for football match outcomes",
