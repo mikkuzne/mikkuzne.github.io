@@ -6,7 +6,8 @@ subtitle: Senior Applied Scientist, <a href="https://aws.amazon.com/" target="_b
 
 profile:
   align: right
-  image:
+  image: prof_pic.png
+  image_circular: true
   more_info: >
     <p>New York, NY</p>
     <p>mikkuzne [at] gmail.com</p>
